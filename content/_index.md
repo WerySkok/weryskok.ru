@@ -130,33 +130,6 @@ title = "Главная"
     </div>
 </section>
 <section class="container mb-5">
-    <h1 class="display-5 mb-4">OpenVK</h1>
-    <p class="lead">
-        Участвую в развитии
-        <a href="https://github.com/openvk/openvk">открытого клона</a> старого
-        ВК и являюсь комьюнити-менеджером там.
-    </p>
-    <div class="row">
-        <div class="col-md-4 mb-4 mb-md-0">
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-dot-circle"></i>&nbsp;OpenVK
-                </div>
-                <div class="card-body text-center">
-                    <div class="btn-group-vertical">
-                        <a
-                            href="https://openvk.su/weryskok"
-                            class="btn btn-primary"
-                            ><i class="fas fa-dot-circle"></i
-                            >&nbsp;アレキサンダー ミンキン</a
-                        >
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<section class="container mb-5">
     <h1 class="display-5 mb-4">Социальные сети и мессенджеры</h1>
     <div class="row">
         <div class="col-md-4 mb-4">
@@ -276,6 +249,23 @@ title = "Главная"
                             href="https://github.com/WerySkok"
                             class="btn btn-primary"
                             ><i class="fab fa-github"></i>&nbsp;WerySkok</a
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-dot-circle"></i>&nbsp;OpenVK
+                </div>
+                <div class="card-body text-center">
+                    <div class="btn-group-vertical">
+                        <a
+                            href="https://openvk.su/weryskok"
+                            class="btn btn-primary"
+                            ><i class="fas fa-dot-circle"></i
+                            >&nbsp;アレキサンダー ミンキン</a
                         >
                     </div>
                 </div>
