@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>
             {% block title %}
-                {% if section.title %}
+                {% if section is defined %}
                     {{ section.title }}
                 {% else %}
                     {{ page.title }}
